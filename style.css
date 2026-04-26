@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+color: #555;
+}
+
+/* Style the header */
+.header {
+  background-color: #fff;
+color: #555;
+  padding: 0px 20px 0px 60px;
+  text-align: left;
+  font-size: 35px;
+text-shadow: 4px 4px 4px #aaa;
+}
+
+h3 {
+  text-align: center;
+}
+
+h2, h3,h4 {
+  display: inline-block;
+}
+
+h4 {
+  text-align: right;
+}
+
+/* Create blueband row */
+.blueband {
+background-color: #00b2b4;
+color: #fff;
+padding: 5px 0px 5px 20px;
+font-size: 18px;
+border-top: 3px solid #00a8a8;
+box-shadow: 0px  10px #aaa;
+}
+
+/* Create three unequal columns that floats next to each other */
+.column {
+  float: left;
+  padding: 0px;
+  /* height: 300px; */ /* Should be removed. Only for demonstration */
+}
+
+/* Left and right column */
+.column.side {
+  width: 15%;
+border: 3px solid #c5d4d4;
+padding: 5px;
+}
+
+/* Middle column */
+.column.middle {
+  width: 70%;
+padding: 30px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the Navigation Menu */
+ul {
+  list-style-type: none; /* Removes bullets */
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: #d4f6f4;
+
+}
+
+li a {
+  display: block; /* Makes the whole link area clickable */
+  color: #606785;
+  padding: 16px 16px;
+  text-decoration: none; /* Removes underlines */
+
+}
+
+/* Change link color on hover */
+li a:hover:not(.active) {
+  background-color: #fff;
+  color: ccc;
+border: none
+}
+
+/* Active link style */
+.active {
+  background-color: #fff;
+  color: white;
+/* Adds a divider line below each item */
+  border: none; 
+}
+
+/* Style the gallery */
+div.gallery 
+{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+padding: 20px;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+/* Style the footer */
+.footer {
+  background-color: #f1f1f1;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .column.side, .column.middle {
+    width: 100%;
+  }
+}
